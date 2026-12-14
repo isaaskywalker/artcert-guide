@@ -55,7 +55,7 @@ a:hover { text-decoration: underline; }
 .mark span:nth-child(2) { background: var(--link); }
 .mark span:nth-child(3) { background: var(--surface-raised); }
 .hero h1 {
-  font-size: clamp(48px, 13vw, 64px);
+  font-size: clamp(34px, 9.4vw, 48px);
   font-weight: 700;
   line-height: 1.1;
   letter-spacing: -2px;
@@ -189,9 +189,9 @@ a:hover { text-decoration: underline; }
 .placeholder { display: none; }
 @media (min-width: 960px) {
   .page { max-width: 1440px; padding: var(--xxl) 64px; }
-  .hero { text-align: left; max-width: 720px; margin-bottom: var(--xl); }
+  .hero { text-align: left; max-width: none; margin-bottom: var(--xl); }
   .mark { justify-content: flex-start; }
-  .hero h1 { font-size: 88px; letter-spacing: -2.8px; line-height: 1.05; }
+  .hero h1 { font-size: 80px; letter-spacing: -2.8px; line-height: 1.05; }
   .hero h1 br { display: none; }
   .lead { font-size: 19px; }
   .finder { display: grid; grid-template-columns: 420px 1fr; gap: 80px; align-items: start; }

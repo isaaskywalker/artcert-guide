@@ -11,9 +11,9 @@ export default function Home() {
           <span />
         </div>
         <h1>
-          어떤 예술을{" "}
+          예술이 돈이 된다는 걸{" "}
           <br />
-          하세요?
+          보여주마
         </h1>
         <p className="lead">
           직업을 입력하면 한국예술인복지재단 예술활동증명 기준으로 내 분야와 준비할 서류를 알려드려요.
