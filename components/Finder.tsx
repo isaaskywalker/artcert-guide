@@ -252,6 +252,7 @@ function Checklist({ sections, storageKey }: { sections: ReturnType<typeof build
           {checked}/{total}
         </span>
       </div>
+      <div className="checklist-body">
       {sections.map((s) => {
         const isDocs = s.title.startsWith("준비할");
         return (
@@ -260,7 +261,7 @@ function Checklist({ sections, storageKey }: { sections: ReturnType<typeof build
             {s.tone === "warn" && s.title.startsWith("채워야") && (
               <p className="note">이 직군은 공식 원문에서 수치를 확정하지 못했어요. 재단 분야별 기준 표를 꼭 확인하세요.</p>
             )}
-            <ul>
+            <ul className={isDocs ? "checks" : undefined}>
               {s.items.map((item, i) => {
                 const id = `${s.title}-${i}`;
                 return isDocs ? (
@@ -278,6 +279,7 @@ function Checklist({ sections, storageKey }: { sections: ReturnType<typeof build
           </div>
         );
       })}
+      </div>
       <div className="actions">
         <a className="btn-primary" href="https://www.kawfartist.kr" target="_blank" rel="noreferrer">
           신청하러 가기
