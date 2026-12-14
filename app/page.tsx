@@ -11,7 +11,7 @@ export default function Home() {
           <span />
         </div>
         <h1>
-          어떤 예술을
+          어떤 예술을{" "}
           <br />
           하세요?
         </h1>

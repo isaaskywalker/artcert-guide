@@ -41,6 +41,7 @@ export default function Finder() {
 
   return (
     <div className="finder">
+      <div className="steps">
       {/* STEP 1 */}
       {!pick && (
         <section className="step">
@@ -199,10 +200,22 @@ export default function Finder() {
         </section>
       )}
 
-      {/* RESULT */}
-      {pick && field && role && stage && method && (
-        <Checklist key={`${field.id}-${role.id}-${stage}-${method}`} storageKey={`${field.id}:${role.id}:${stage}:${method}`} sections={buildChecklist(field, role, stage, method)} />
-      )}
+      </div>
+
+      <div className="pane">
+        {pick && field && role && stage && method ? (
+          <Checklist
+            key={`${field.id}-${role.id}-${stage}-${method}`}
+            storageKey={`${field.id}:${role.id}:${stage}:${method}`}
+            sections={buildChecklist(field, role, stage, method)}
+          />
+        ) : (
+          <div className="placeholder">
+            <p className="placeholder-title">준비 목록</p>
+            <p>왼쪽에서 직업, 신청 구분, 증명 방법을 고르면 여기에 채워야 할 기준과 준비할 서류가 나와요.</p>
+          </div>
+        )}
+      </div>
     </div>
   );
 }

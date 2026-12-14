@@ -182,3 +182,31 @@ a:hover { text-decoration: underline; }
 
 .search input:focus-visible { box-shadow: none; }
 .actions .link-btn { align-self: center; }
+
+/* 데스크톱 레이아웃 */
+.placeholder { display: none; }
+@media (min-width: 960px) {
+  .page { max-width: 1120px; padding: var(--xxl) 40px; }
+  .hero { text-align: left; max-width: 720px; margin-bottom: var(--xl); }
+  .mark { justify-content: flex-start; }
+  .hero h1 { font-size: 88px; letter-spacing: -2.8px; line-height: 1.05; }
+  .hero h1 br { display: none; }
+  .lead { font-size: 19px; }
+  .finder { display: grid; grid-template-columns: 420px 1fr; gap: var(--xxl); align-items: start; }
+  .steps { display: flex; flex-direction: column; gap: var(--lg); }
+  .pane { position: sticky; top: var(--md); max-height: calc(100vh - 64px); overflow-y: auto; padding-right: 8px; }
+  .checklist { padding-top: 0; }
+  .placeholder {
+    display: block; background: var(--surface); border-radius: var(--r-sm);
+    padding: var(--lg); color: var(--muted);
+  }
+  .placeholder-title { font-size: 40px; font-weight: 700; color: var(--ink); letter-spacing: -1px; margin: 0 0 var(--xs); }
+}
+@media (max-width: 959px) {
+  .steps { display: flex; flex-direction: column; gap: var(--lg); }
+}
+@media print {
+  .finder { display: block; }
+  .pane { position: static; max-height: none; overflow: visible; }
+  .placeholder { display: none; }
+}
