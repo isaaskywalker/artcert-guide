@@ -826,8 +826,8 @@ export const METHODS: Record<Method, { title: string; summary: string; validity:
   },
   income: {
     title: "예술활동 수입",
-    summary: "예술활동으로 받은 돈으로 증명해요. 최근 1년 120만원 이상, 또는 최근 5년 600만원 이상이어야 해요.",
-    validity: "재단 안내 기준: 1년 기준은 유효기간 1년, 5년 기준은 유효기간 5년",
+    summary: "예술활동으로 받은 돈으로 증명해요. 최근 1년 120만원 이상, 또는 최근 5년 600만원 이상이어야 해요. 계약서가 꼭 필요해요.",
+    validity: "1년 기준이면 유효기간 1년, 5년 기준이면 5년",
   },
   exception: {
     title: "기준 외 활동",
@@ -837,7 +837,7 @@ export const METHODS: Record<Method, { title: string; summary: string; validity:
   newcomer: {
     title: "신진예술인",
     summary: "예술활동증명을 한 번도 완료한 적 없는 분만 신청할 수 있어요. 최근 2년 안에 1회 이상의 전문 예술활동이면 돼요.",
-    validity: "유효기간 2년, 연장 불가",
+    validity: "유효기간 2년",
   },
 };
 
