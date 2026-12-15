@@ -1,4 +1,4 @@
-import Finder from "@/components/Finder";
+import HomeSwitch from "@/components/Home";
 import { SOURCES } from "@/lib/data";
 
 export default function Home() {
@@ -16,11 +16,11 @@ export default function Home() {
           보여주마
         </h1>
         <p className="lead">
-          직업을 입력하면 한국예술인복지재단 예술활동증명 기준으로 내 분야와 준비할 서류를 알려드려요.
+          한국예술인복지재단 기준으로 예술활동증명 서류부터 지원금 한도까지 알려드려요.
         </p>
       </header>
 
-      <Finder />
+      <HomeSwitch />
 
       <footer className="footer">
         <p className="disclaimer">
